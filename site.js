@@ -133,13 +133,6 @@ const creditText = k => `${PHOTOS[k].cap}, ${PHOTOS[k].place}. Photo: ${PHOTOS[k
       <div>${logo()}<p>Driving Global Sustainability, One Solution at a Time. Climate research, policy tools and education, from rural West Bengal to your local town hall.</p>
         <div class="socials">${social}<a href="mailto:${ENVIRA.email}" aria-label="email">${icon.mail}</a></div></div>
       <div><h4>Explore</h4><ul>${links.map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join('')}</ul></div>
-      <div><h4>Live Tools</h4><ul>
-        <li><a href="https://carbon-arbitrage.streamlit.app/" target="_blank" rel="noopener">Carbon Arbitrage</a></li>
-        <li><a href="https://decarbonization-policy-final.streamlit.app/" target="_blank" rel="noopener">Decarbonization Policy</a></li>
-        <li><a href="https://arunlandfillmethanefinal.streamlit.app/" target="_blank" rel="noopener">Landfill Methane</a></li>
-        <li><a href="https://us-county-hiddenchampions-saf-pilot-v1.streamlit.app/" target="_blank" rel="noopener">Climate Tech Networks</a></li>
-        <li><a href="https://drive.google.com/file/d/1mZivHKf5g9Bf-9r10wjyDVkcw150IDR6/view" target="_blank" rel="noopener">Climate Finance Paper</a></li>
-      </ul></div>
       <div><h4>Contact</h4><ul>
         <li><a href="mailto:${ENVIRA.email}">${ENVIRA.email}</a></li>
         <li><a href="mailto:${ENVIRA.partnershipsEmail}">${ENVIRA.partnershipsEmail}</a></li>
